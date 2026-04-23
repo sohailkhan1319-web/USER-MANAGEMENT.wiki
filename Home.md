@@ -1,4 +1,4 @@
-**********************************************************_Welcome to the USER-MANAGEMENT wiki!_**********************************************************
+*********************************************************_Welcome to the USER-MANAGEMENT wiki!_**********************************************************
 
 USER - A user in Oracle Database is an account that allows a person or application to connect to the database and access resources based on assigned roles and privileges.
 
